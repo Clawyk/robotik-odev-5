@@ -1,0 +1,7 @@
+*.jpeg
+*.jpg
+__pycache__/
+*.pyc
+build/
+install/
+log/

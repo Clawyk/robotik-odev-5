@@ -1,0 +1,11 @@
+/kt1/daire_param:
+  ros__parameters:
+    linear_hiz: 2.0
+    angular_hiz: 1.0
+    frekans: 10.0
+
+/kt2/daire_param:
+  ros__parameters:
+    linear_hiz: 1.5
+    angular_hiz: -2.0
+    frekans: 10.0
